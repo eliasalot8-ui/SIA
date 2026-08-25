@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="55%" stop-color="#161311"/>
+      <stop offset="100%" stop-color="#241a16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#ff3c1c" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff3c1c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="250" x2="1600" y2="250"/>
+    <line x1="0" y1="500" x2="1600" y2="500"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="1000"/>
+    <line x1="500" y1="0" x2="500" y2="1000"/>
+    <line x1="800" y1="0" x2="800" y2="1000"/>
+    <line x1="1100" y1="0" x2="1100" y2="1000"/>
+    <line x1="1400" y1="0" x2="1400" y2="1000"/>
+  </g>
+  <g transform="translate(800,430)" opacity="0.9">
+    <rect x="-190" y="-90" width="380" height="180" rx="14" fill="#ff3c1c"/>
+    <g fill="#ffffff">
+      <rect x="-150" y="-50" width="46" height="46" rx="6"/>
+      <rect x="-90" y="-50" width="46" height="46" rx="6" opacity="0.5"/>
+      <rect x="-150" y="10" width="46" height="46" rx="6" opacity="0.5"/>
+      <rect x="-90" y="10" width="46" height="46" rx="6"/>
+    </g>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#ffffff">SIA</text>
+  </g>
+  <rect y="700" width="1600" height="300" fill="url(#floor)"/>
+</svg>
